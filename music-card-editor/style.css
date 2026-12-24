@@ -1,0 +1,34 @@
+* { box-sizing: border-box }
+body { background: #edece6; color: #191918; font: 15px/1.4 system-ui, sans-serif; margin: 0 }
+main { max-width: 1110px; min-height: 100svh; margin: auto; padding: 36px; display: grid; grid-template-columns: 326px 1fr; align-items: center; gap: 5% }
+h1 { margin: 0; font-size: 32px; letter-spacing: -.055em }
+p, small { color: #56564f; font-size: 14px }
+p { margin: 5px 0 23px }
+small { display: block; margin-top: 10px; text-align: center; font-size: 12px }
+fieldset { padding: 0; margin: 0; border: none; display: grid; gap: 15px; min-width: 0 }
+label, output { font-size: 13px; font-weight: 600 }
+input, select, button, .upload { display: block; width: 100%; font: 15px system-ui; background: #fbfaf6; color: inherit; border: 1px solid #c7c6bd; border-radius: 7px; padding: 9px 11px; margin-top: 5px }
+select, button, .upload, #width, #fill { cursor: pointer }
+button, .upload { text-align: center; font-weight: 600; margin: 0 }
+button:hover, .upload:hover { border-color: #171717 }
+.upload { position: relative; background: transparent; border-style: dashed; border-color: #838479 }
+.upload input { position: absolute; inset: 0; opacity: 0; cursor: pointer; margin: 0 }
+.upload:focus-within { outline: 2px solid #2360bb }
+output { float: right; font-family: monospace }
+#width, #bleed { margin: 6px 0 0; padding: 0; accent-color: #171717 }
+#bleed { width: 17px; height: 17px; margin: 0 }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
+.toggle, .color { display: flex; align-items: center; gap: 10px }
+#fill { height: 38px; padding: 3px; margin: 0 }
+#save { background: #191919; border: 0; color: white; padding: 14px }
+#save:hover { background: #383833 }
+.stage { display: grid; place-items: center; min-width: 0; filter: drop-shadow(0 16px 18px #231d1328) }
+canvas { width: min(100%, 62vh); height: auto; cursor: grab; touch-action: none }
+canvas:active { cursor: grabbing }
+canvas:not(.bleed) { clip-path: inset(3.20856% 4.37956% round 5.84% / 4.28%) }
+@media (max-width: 760px) {
+  main { display: flex; flex-direction: column-reverse; gap: 20px; justify-content: flex-end; padding: 20px }
+  .stage, section { width: min(100%, 410px) }
+  canvas { width: min(100%, 33vh) }
+  h1 { font-size: 27px }
+}

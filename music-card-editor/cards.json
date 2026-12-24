@@ -1,0 +1,10 @@
+[
+  {"id": "boombox",    "title": "Boombox",       "image": "art/boombox.jpg",     "width": 700},
+  {"id": "walkman",    "title": "Walkman",       "image": "art/walkman.jpg",     "width": 945},
+  {"id": "cassette",   "title": "Tape Cassette", "image": "art/cassette.jpg",    "width": 710},
+  {"id": "turntable",  "title": "Turntable",     "image": "art/turntable.jpg",   "width": 680, "x": 0},
+  {"id": "cdplayer",   "title": "CD Player",     "image": "art/cdplayer.jpg",    "width": 700},
+  {"id": "ipod",       "title": "iPod",          "image": "art/ipod.jpg",        "width": 945, "x": -130},
+  {"id": "headphones", "title": "Headphones",    "image": "art/headphones.jpg",  "width": 700, "y": 0},
+  {"id": "after-hours","title": "After Hours",   "image": "art/after-hours.png", "width": 945, "artist": "Signal Club"}
+]

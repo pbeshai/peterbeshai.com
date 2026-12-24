@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Music card editor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section>
+    <h1>Music card editor</h1>
+    <p id="status" role="status">Loading artwork and type…</p>
+    <fieldset disabled>
+      <label>Example<select id="examples"></select></label>
+      <label class="upload">Choose your own artwork
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp">
+      </label>
+      <label>Artist<input id="artist" placeholder="Optional" maxlength="100"></label>
+      <label>Title<input id="title" maxlength="100"></label>
+      <label>Image width <output id="size"></output>
+        <input id="width" type="range" min="140" max="3000" step="1">
+      </label>
+      <div class="pair">
+        <label>Left (px)<input type="number" id="x" step="1"></label>
+        <label>Top (px)<input type="number" id="y" step="1"></label>
+      </div>
+      <div class="pair">
+        <label class="color">Fill <input type="color" id="fill" value="#000000"></label>
+        <button id="reset">Reset crop</button>
+      </div>
+      <div class="pair">
+        <label class="toggle"><input type="checkbox" id="bleed"> Show bleed</label>
+        <button id="copy">Copy JSON</button>
+      </div>
+      <button id="save">Download PNG ↓</button>
+    </fieldset>
+    <small>822 × 1122 px · Includes 36 px bleed</small>
+  </section>
+  <div class="stage">
+    <canvas id="card" width="822" height="1122" aria-label="Card preview. Drag to move the image or edit Left and Top."></canvas>
+  </div>
+</main>
+<script type="module">
+  import('./editor.js').then(() => { window.editorReady = true; }).catch(error => {
+    window.editorError = error.message;
+    document.querySelector('#status').textContent =
+      'Could not start the editor. Check your connection and WebGL support. ' + error.message;
+  });
+</script>
+</body>
+</html>
