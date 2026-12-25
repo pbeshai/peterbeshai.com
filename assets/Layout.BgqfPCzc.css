@@ -382,10 +382,6 @@
     margin-top: calc(var(--spacing) * 8);
   }
 
-  .mt-32 {
-    margin-top: calc(var(--spacing) * 32);
-  }
-
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
   }
@@ -412,6 +408,10 @@
 
   .inline-block {
     display: inline-block;
+  }
+
+  .max-h-80 {
+    max-height: calc(var(--spacing) * 80);
   }
 
   .w-full {
@@ -465,6 +465,10 @@
 
   .bg-black {
     background-color: var(--color-black);
+  }
+
+  .object-contain {
+    object-fit: contain;
   }
 
   .object-cover {
